@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Задание 1: ФИО</title>
+</head>
+<body>
+    <script>
+        var surname = prompt("Введите свою фамилию", "Иванов");
+        var name = prompt("Введите свое имя", "Иван");
+        var patronymic = prompt("Введите свое отчество", "Иванович");
+        var fullName = surname + " " + name + " " + patronymic;
+        var isConfirmed = confirm(fullName + "\nВсе верно?");
+        if (isConfirmed == true) {
+            alert("Молодец, " + fullName);
+        } else {
+            alert("Ошибка в данных");
+        }
+    </script>
+</body>
+</html>
